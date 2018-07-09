@@ -41,4 +41,5 @@ _This is a very easy (and **free**) way to host static web pages!_
 16. Type `git push origin master` to push your commit to GitHub  
 17. Go to your repo on GitHub and view your changes
 18. On a new tab on your browser, go to your page by typing in the url `<username>.github.io`  
+_You might need to wait 5-10 minutes_
   ![github-page hosted](img/github-page_hosted.png)
