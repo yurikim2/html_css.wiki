@@ -1,5 +1,16 @@
 
 
+# Our First HTML Code
+> Let's try making our simplest code using HTML!
+1. Open NotePad application  
+_These instructions are made assuming the user is using Windows OS_
+2. Type in the following code  
+`<h1>Hello World!</h1>`
+3. Save the file as `index.html`  
+_Make sure you set the file format to 'All files'_
+4. Find the file from File Explorer and drag the file to a new tab in Chrome browser
+![simple-drag](img/simple-drag.png)
+5. You have just made your first code with HTML!  
 
 # Using C9 and GitHub Pages
 > Let's start coding with C9 and build our own website using GitHub pages!
