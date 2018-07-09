@@ -2,8 +2,25 @@
 > Let's start coding with C9 and build our own website using GitHub pages!
 ## Github Pages
 Using GitHub Pages, we can host public web pages on GitHub's servers via Git repositories.  
-_This is a very easy (and **free**) way to host static web pages!_
+This is a very easy (and **free**) way to host static web pages!
 
+### Before getting started
+Let's change our index.html file like below just to make it look nicer.  
+You can put your own name in the `<title>` element instead of mine!
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Yuri's Page!</title>
+  </head>
+  <body>
+    <h1>This is my first page.</h1>
+    <p>I am very proud of it.</p>
+  </body>
+</html>
+```
+Now we are ready.
 ### Let's get started!
 1. Go to [GitHub](https://github.com)
 2. Create a GitHub account (keep the free plan)
@@ -13,11 +30,11 @@ _This is a very easy (and **free**) way to host static web pages!_
 4. Go to [C9](https://c9.io) and click the GitHub icon
 5. Authorization
 6. Enter your GitHub account email and password and sign in
-7. Go to 'Repositories' and Clone your repo    
+7. Go to 'Repositories' and clone your repo    
   ![c9-clone repo](img/c9-clone_repo.png)
 8. Create a Workspace from repo    
   ![c9-create workspace](img/c9-create_workspace.png)
-9. Upload your `index.html` file!    
+9. Upload your `index.html` file    
   ![c9-upload file](img/c9-upload_file.png)
 10. Some useful shortcuts for editing
     * Ctrl + s = save current file
