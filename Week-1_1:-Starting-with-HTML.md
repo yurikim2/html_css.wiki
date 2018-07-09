@@ -69,7 +69,8 @@ Try changing a part of your `index.html` code like the following.
 ...
 ```
 Check how it looks on your browser.  
-As you may have guessed, the `<ul>` tag is for unordered lists.  
+As you may have guessed, the `<ul>` tag is used for unordered lists.  
+In HTML, it is a convention to break line and **indent 2 spaces** when nesting elements, but this is not mandatory. (However, it is recommended to follow the convention for code readability.)  
   
 [Learn more about HTML lists](https://www.w3schools.com/html/html_lists.asp)
 
