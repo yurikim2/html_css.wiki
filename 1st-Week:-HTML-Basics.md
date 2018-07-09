@@ -31,14 +31,14 @@ _This is a very easy (and **free**) way to host static web pages!_
   ![c9-preview.png](img/c9-preview.png)
 12. You can preview on your browser as well
   ![c9-preview on browser](img/c9-preview_browser.png)  
-**From Here, you **
+**You will have to reference the following 13~16 steps every time you want to reflect your changes to your GitHub repo**
 13. Type `git status` on your bash to check untracked files  
   _Do not worry if you don't understand some ideas related to git! For now, let's just follow these instructions to host the pages we have made._
   ![c9-bash git status](img/c9-bash-status)
 14. Type `git add index.html` on your bash to add your file
   _Alternatively, you can type `git add .` to add all files that have changed! (which is, in our case, only the `index.html` file)_
 15. Type `git commit -m "initial commit"` to commit your changes
-16. Type `git push origin master` to push your commit to GitHub
+16. Type `git push origin master` to push your commit to GitHub  
 17. Go to your repo on GitHub and view your changes
-18. On a new tab on your browser, go to your page by typing in the url `\<username\>.github.io`  
-  ![github-page hosted](img/github-page_hosted)
+18. On a new tab on your browser, go to your page by typing in the url `<username>.github.io`  
+  ![github-page hosted](img/github-page_hosted.png)
