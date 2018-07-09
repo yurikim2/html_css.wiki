@@ -25,7 +25,7 @@ Try adding some code to your `index.html` file like below.
 ```
 Then, drag it to your browser again to view how your page has changed.  
 Your page should look similar as below.
-![simple-code2](img/simple-code2)
+![simple-code2](img/simple-code2.png)
 What kind of changes do you notice? Let's go over them.  
 * **You cannot see the content between `<!--` and `-->` on the browser!**  
     This is because `<!--` and `-->` are used to indicate the start and the end of a comment.  
