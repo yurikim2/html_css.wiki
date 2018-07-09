@@ -10,7 +10,7 @@ _This is a very easy (and **free**) way to host static web pages!_
 ### Let's get started!
 1. Go to [GitHub](https://github.com)
 2. Create a GitHub account (keep the free plan)
-3. Create a New User Pages Repository
+3. Create a New User Pages Repository  
   _The Repository name should be **{username}.github.io**_  
   ![creating a repository](img/github-account.png)
 4. Go to [C9](https://c9.io) and click the GitHub icon
