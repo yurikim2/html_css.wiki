@@ -11,7 +11,7 @@ Put in the following code in your `practice.html` file.
 ```html
 <h1>Becoming a Web Designer</h1>
 <h2>How do I become a Web Designer?</h2>
-<h3>Learn HTML &amp CSS</h3>
+<h3>Learn HTML &amp; CSS</h3>
 <p>
   HTML and CSS are the most <em>basic</em> languages for web designing!
 </p>
