@@ -39,11 +39,23 @@ Tags `<h1>` ~ `<h6>` define headings.
 ## Bold & Italic
 The `<strong>` tag is used for important text.  
 Most browsers render the text bold.  
-
-## Quote
+  
 The `<em>` tag is used to emphasize text.  
 Most browsers render the text in italics.  
-
+  
+## Quote
+The `<q>` tag is used for a short quotation.  
+Browsers normally insert quotation marks around the quotation.  
+<blockquote>**Note:** Why use `<q>` tags instead of just using `""`? <br />
+<p>By doing this, we let the browser know that the text is an actual quote. This is useful because
+  <ul>
+    <li>It will be rendered in an optimal way even in mobile devices or speech recognizing browsers for visually impaired people.</li>
+    <li>It is useful for search engines that might try specifically to find web pages with quotes.</li>
+    <li>We can give style to the elements in a consistent way. (You will understand this after learning CSS.)</li>
+  </ul>
+</p>
+</blockquote>  
+  
 ## Special Characters
 There are some characters in HTML that you cannot simply type in a text editor.  
 Instead, you have to use alternative codes for them.  
