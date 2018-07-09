@@ -1,16 +1,30 @@
 
 
-# Our First HTML Code
+# Starting with HTML
 > Let's try making our simplest code using HTML!
+## Our First HTML Code
 1. Open NotePad application  
 _These instructions are made assuming the user is using Windows OS_
 2. Type in the following code  
-`<h1>Hello World!</h1>`
+`<h1>This is my first page.</h1>`
 3. Save the file as `index.html`  
 _Make sure you set the file format to 'All files'_
 4. Find the file from File Explorer and drag the file to a new tab in Chrome browser
 ![simple-drag](img/simple-drag.png)
 5. You have just made your first code with HTML!  
+The \<h1\> is a heading 1 tag, which is used to define the most important heading.  
+## Let's try adding some more code!
+Try adding some code to your `index.html` file like below.
+`<!-- start of page -->
+<h1>This is my first page.</h1>
+<!-- explanation about my feelings -->
+<p>I am very proud of it. <br>
+  Would you like to take a look at it?</p>`
+Then, drag it to your browser again to view how your page has changed.  
+What kind of changes do you notice? Let's go over them.  
+* **You cannot see the content between `<!--` and `-->` on the browser!**  
+    This is because `<!--` and `-->` are used to indicate the start and the end of a comment.  
+    A comment is a piece of code which is ignored by the browser. It is used to clarify codes. Using comments is a good practice to enhance code readability as your code gets more complicated. 
 
 # Using C9 and GitHub Pages
 > Let's start coding with C9 and build our own website using GitHub pages!
