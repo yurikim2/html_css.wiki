@@ -29,13 +29,13 @@ Your page should look similar as below.
 What kind of changes do you notice? Let's go over them.  
 * **You cannot see the content between `<!--` and `-->` on the browser!**  
     This is because `<!--` and `-->` are used to indicate the start and the end of a comment.  
-    _A **comment** is a piece of code which is ignored by the browser. It is used to clarify codes. Using comments is a good practice to enhance code readability as your code gets more complicated._
-* **The content displayed by the `<p>` tag is smaller**
+    > A **comment** is a piece of code which is ignored by the browser. It is used to clarify codes. Using comments is a good practice to enhance code readability as your code gets more complicated.
+* **The content displayed by the `<p>` tag is smaller**  
     The `<p>` tag is used to indicate paragraphs
-* **Pressing Enter on your code does not mean a new line on the browser!**
+* **Pressing Enter on your code does not mean a new line on the browser!**  
     HTML ignores new line made by pressing the \<Enter\> key.  
     _(It also does not reflect 2 or more spaces between letters)_
-* **Instead, the `<br>` tag makes a line break**
+* **Instead, the `<br>` tag makes a line break**  
 * **The `<br>` tag does not have an end tag!  
     Elements with only a start tag and no content or end tag are called **empty element""s.  
     Empty elements can be closed in the opening tag like this: `<br />`. (This means exactly the same thing as `<br>`)
