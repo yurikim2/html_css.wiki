@@ -23,6 +23,9 @@ _This is a very easy (and **free**) way to host static web pages!_
 9. Upload your `index.html` file!    
   ![c9-upload file](img/c9-upload_file.png)
 10. Some useful shortcuts for editing
-
+...* Ctrl + s = save current file
+...* Ctrl + z = undo previous action
+...* Ctrl + Shift + z = redo the action
+...* [and more](https://docs.c9.io/docs/keybindings)
 11. You can use 'Preview' to check your changes in real time    
   ![c9-preview.png](img/c9-preview.png)
