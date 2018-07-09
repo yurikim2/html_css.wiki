@@ -89,7 +89,7 @@ Here is an example of a simple HTML code.
 </html>
 ```
 The structure of this code can be translated as the following tree diagram.  
-![nested-tree](img/nested-tree.jpg)
+![nested-tree](img/nested-tree.jpg)  
 In the diagram, the `<html>` tag is the root tag.  
 The parent of `<head>` is `<html>`, while `<head>` has one child, `<title>`.  
 
@@ -108,3 +108,13 @@ The following is the basic HTML document structure.
   </body>
 </html>
 ```
+* `<!DOCTYPE html>` lets the browser know that we are using modern HTML code.  
+This should come at the very beginning of the code to make sure the browser reads our code using HTML5.  
+* The whole code is inside the `<html>` element.
+The browser will now know that this file is an HTML file.  
+* The `<head>` element contains information about the web page.
+    * The `<meta>` tag with the attribute `charset` set as `"utf-8"` tells the browser we want access to utf-8 character sets on our page.  
+    _Notice that the `<meta>` is an empty element, just like `<br>`!_  
+    (We will get to attributes soon, don't worry if you do not know what it is for now.)  
+    * The `<title>` tag contains the title of our page, which is showed on the top of our browser tab.  
+* The content to be displayed is inside the `<body>` element.
