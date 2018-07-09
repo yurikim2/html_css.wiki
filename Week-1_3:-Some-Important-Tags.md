@@ -47,13 +47,13 @@ Most browsers render the text in italics.
 The `<q>` tag is used for a short quotation.  
 Browsers normally insert quotation marks around the quotation.  
   
-#### **Note:** Why use `<q>` tags instead of just using `""`?  
+  
+#### Why use `<q>` tags instead of just using `""`?  
 By doing this, we let the browser know that the text is an actual quote. This is useful because
 * It will be rendered in an optimal way even in mobile devices or speech recognizing browsers for visually impaired people.
 * It is useful for search engines that might try specifically to find web pages with quotes.
 * We can give style to the elements in a consistent way. (You will understand this after learning CSS.)
-
-
+  
   
 ## Special Characters
 There are some characters in HTML that you cannot simply type in a text editor.  
