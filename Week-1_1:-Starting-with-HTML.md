@@ -84,7 +84,7 @@ Here is an example of a simple HTML code.
   </head>
   <body>
     <p>
-    To quote Yuri, <q>It is very important to understand nested relations in HTML.</q>
+      To quote Yuri, <q>It is very important to understand nested relations in HTML.</q>
     </p>
   </body>
 </html>
