@@ -36,9 +36,32 @@ What kind of changes do you notice? Let's go over them.
     HTML ignores new line made by pressing the \<Enter\> key.  
     _(It also does not reflect 2 or more spaces between letters)_
 * **Instead, the `<br>` tag makes a line break**  
-* **The `<br>` tag does not have an end tag!  
+* **The `<br>` tag does not have an end tag!**  
     Elements with only a start tag and no content or end tag are called **empty element""s.  
     Empty elements can be closed in the opening tag like this: `<br />`. (This means exactly the same thing as `<br>`)
+
+## Nested Structure of HTML
+
+
+
+
+
+## HTML Document Structure
+The following is the basic HTML document structure.
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Yuri's Page!</title>
+  </head>
+  <body>
+    <h1>This is my first page.</h1>
+    <p>I am very proud of it.</p>
+  </body>
+</html>
+```
+
 
 # Using C9 and GitHub Pages
 > Let's start coding with C9 and build our own website using GitHub pages!
