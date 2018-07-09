@@ -117,4 +117,5 @@ The browser will now know that this file is an HTML file.
     _Notice that the `<meta>` is an empty element, just like `<br>`!_  
     (We will get to attributes soon, don't worry if you do not know what it is for now.)  
     * The `<title>` tag contains the title of our page, which is showed on the top of our browser tab.  
-* The content to be displayed is inside the `<body>` element.
+* The content to be displayed is inside the `<body>` element.  
+  Note that **only** the content inside the `<body>` element is displayed in a browser.
