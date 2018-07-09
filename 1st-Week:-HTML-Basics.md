@@ -20,7 +20,8 @@ Try adding some code to your `index.html` file like below.
 <h1>This is my first page.</h1>
 <!-- explanation about my feelings -->
 <p>I am very proud of it. <br>
-  Would you like to take a look at it?</p>```
+  Would you like to take a look at it?</p>
+```
 Then, drag it to your browser again to view how your page has changed.  
 What kind of changes do you notice? Let's go over them.  
 * **You cannot see the content between `<!--` and `-->` on the browser!**  
