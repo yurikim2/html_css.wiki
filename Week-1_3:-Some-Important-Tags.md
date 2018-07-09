@@ -21,7 +21,8 @@ Put in the following code in your `practice.html` file.
 </p>
 <h3>Learn to use diverse libraries</h3>
 <p>
-  <strong>Note:</strong> I recommend you to learn Vanilla JavaScript before getting into advanced libraries.
+  <strong>Note:</strong> 
+  I recommend you to learn Vanilla JavaScript before getting into advanced libraries.
 </p>
 <h2>What makes a better Web Designer?</h2>
 <p>
