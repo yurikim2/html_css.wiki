@@ -1,5 +1,5 @@
 # Some Important HTML Tags
-> Let's learn how to use some of the most commonly used tags in HTML5!
+> Let's learn how to use some of the most commonly used tags in HTML5!  
 There are so many tags in HTML5, which we cannot cover all throughout this course.  
 For those of you who want to dig deeper, you can look up for more tags in [w3schools](https://www.w3schools.com/tags/default.asp).
 
