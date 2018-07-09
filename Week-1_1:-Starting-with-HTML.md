@@ -51,7 +51,8 @@ Try replacing your `index.html` file with the following code.
 ```
 Check how your page looks on your browser.  
 * `<ol>` tag is for ordered lists  
-* We use `<li>` tags to represent each listed item  
+* We use `<li>` tags to represent each listed item   
+  
 What if you wanted to add a list of items to buy below the third `<li>` element?
 Just like you put `<li>` tags in between the start and end tags of `<ol>`, you can simply add elements inside another element! This is called **nesting**.  
   
