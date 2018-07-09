@@ -86,3 +86,4 @@ This code will result in the following representation.
 * Registered symbol: ®
 * Trademark symbol: ™  
   
+[See more special characters](https://www.w3schools.com/htmL/html_symbols.asp)
