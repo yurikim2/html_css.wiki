@@ -15,11 +15,11 @@ _Make sure you set the file format to 'All files'_
 The \<h1\> is a heading 1 tag, which is used to define the most important heading.  
 ## Let's try adding some more code!
 Try adding some code to your `index.html` file like below.  
-    `<!-- start of page -->
+    ```<!-- start of page -->
 <h1>This is my first page.</h1>
 <!-- explanation about my feelings -->
 <p>I am very proud of it. <br>
-  Would you like to take a look at it?</p>`
+  Would you like to take a look at it?</p>```
 Then, drag it to your browser again to view how your page has changed.  
 What kind of changes do you notice? Let's go over them.  
 * **You cannot see the content between `<!--` and `-->` on the browser!**  
