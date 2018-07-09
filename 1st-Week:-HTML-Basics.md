@@ -29,7 +29,6 @@ Your page should look similar as below.
 What kind of changes do you notice? Let's go over them.  
 * **You cannot see the content between `<!--` and `-->` on the browser!**  
     This is because `<!--` and `-->` are used to indicate the start and the end of a comment.  
-<br />
     > A **comment** is a piece of code which is ignored by the browser. It is used to clarify codes. Using comments is a good practice to enhance code readability as your code gets more complicated.
 * **The content displayed by the `<p>` tag is smaller**  
     The `<p>` tag is used to indicate paragraphs
