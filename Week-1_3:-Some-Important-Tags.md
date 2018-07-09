@@ -10,6 +10,7 @@ Let's make a new file in your C9 workspace, named `practice.html` to experiment 
 ## Headings
 Tags `<h1>` ~ `<h6>` define headings.  
 `<h1>` defines the most important heading, while `<h6>` defines the least important.  
+  
 Try using some of these tags to display some kind of content in your `practice.html` file and use the 'Preview' feature to check how it works!  
 > **Note:** Do not use HTML headings to make text big or bold. Headings are for headings only.
 
