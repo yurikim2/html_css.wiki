@@ -4,7 +4,7 @@
 # Using C9 and GitHub Pages
 > Let's start coding with C9 and build our own website using GitHub pages!
 ## Github Pages
-Using GitHub Pages, we can host public web pages on GitHub's servers via Git repositories.
+<p>Using GitHub Pages, we can host public web pages on GitHub's servers via Git repositories.</p>
 _This is a very easy (and **free**) way to host static web pages!_
 
 ### Let's get started!
