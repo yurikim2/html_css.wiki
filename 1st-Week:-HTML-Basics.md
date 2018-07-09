@@ -35,7 +35,7 @@ _This is a very easy (and **free**) way to host static web pages!_
 13. Type `git status` on your bash to check untracked files  
   _Do not worry if you don't understand some ideas related to git! For now, let's just follow these instructions to host the pages we have made._
   ![c9-bash git status](img/c9-bash-status.png)
-14. Type `git add index.html` on your bash to add your file
+14. Type `git add index.html` on your bash to add your file  
   _Alternatively, you can type `git add .` to add all files that have changed! (which is, in our case, only the `index.html` file)_
 15. Type `git commit -m "initial commit"` to commit your changes
 16. Type `git push origin master` to push your commit to GitHub  
