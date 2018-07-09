@@ -3,5 +3,5 @@
 1. Go to [GitHub](https://github.com)
 2. Create a GitHub account (keep the free plan)
 3. Create a New User Pages Repository
-  * The Repository name should be **<username>.github.io**
+  * The Repository name should be **{username}.github.io**
   
