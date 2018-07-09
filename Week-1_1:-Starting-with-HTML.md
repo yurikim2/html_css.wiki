@@ -1,3 +1,7 @@
+## Before Starting
+Let's learn about the structure of Web and What HTML & CSS are!
+[html_1](ppt/html_1.pdf)
+
 # Starting with HTML
 > Let's try making our simplest code using HTML!
 ## Our First HTML Code
