@@ -19,10 +19,10 @@ _This is a very easy (and **free**) way to host static web pages!_
 7. Go to 'Repositories' and Clone your repo    
   ![c9-clone repo](img/c9-clone_repo.png)
 8. Create a Workspace from repo    
-  ![c9-create workspace](img/c9-create_workspace)
+  ![c9-create workspace](img/c9-create_workspace.png)
 9. Upload your `index.html` file!    
   ![c9-upload file](img/c9-upload_file.png)
 10. Some useful shortcuts for editing
 
 11. You can use 'Preview' to check your changes in real time    
-  ![c9-preview.png](img/c9-preview)
+  ![c9-preview.png](img/c9-preview.png)
