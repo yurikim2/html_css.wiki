@@ -73,7 +73,25 @@ As you may have guessed, the `<ul>` tag is for unordered lists.
   
 [Learn more about HTML lists](https://www.w3schools.com/html/html_lists.asp)
 
-
+### Understanding Nested Relations
+We can have a better understanding about nested relations using **trees** to visualize them.  
+Here is an example of a simple HTML code.  
+```html
+<html>
+  <head>
+    <title>About Nested Relations</title>
+  </head>
+  <body>
+    <p>
+    To quote Yuri, <q>It is very important to understand nested relations in HTML.</q>
+    </p>
+  </body>
+</html>
+```
+The structure of this code can be translated as the following tree diagram.  
+![nested-tree](img/nested-tree.jpg)
+In the diagram, the `<html>` tag is the root tag.  
+The parent of `<head>` is `<html>`, while `<head>` has one child, `<title>`.  
 
 ## HTML Document Structure
 The following is the basic HTML document structure.
