@@ -59,6 +59,7 @@ By doing this, we let the browser know that the text is an actual quote. This is
 ## Special Characters
 There are some characters in HTML that you cannot simply type in a text editor.  
 Instead, you have to use alternative codes for them.  
+  
 These are some of the most commonly used special characters in HTML.  
 ```html
 <ul>
@@ -86,4 +87,6 @@ This code will result in the following representation.
 * Registered symbol: ®
 * Trademark symbol: ™  
   
+We cannot directly type these characters because they can erroneously be recognized as HTML markup.  
+You do not need to memorize these because you can always reference them in Google or the following link!  
 [See more special characters](https://www.w3schools.com/htmL/html_symbols.asp)
