@@ -11,7 +11,7 @@ Put in the following code in your `practice.html` file.
 ```html
 <h1>Becoming a Web Designer</h1>
 <h2>How do I become a Web Designer?</h2>
-<h3>Learn HTML &amp; CSS</h3>
+<h3>Learn HTML and CSS</h3>
 <p>
   HTML and CSS are the most <em>basic</em> languages for web designing!
 </p>
@@ -46,15 +46,14 @@ Most browsers render the text in italics.
 ## Quote
 The `<q>` tag is used for a short quotation.  
 Browsers normally insert quotation marks around the quotation.  
-<blockquote>**Note:** Why use `<q>` tags instead of just using `""`? <br />
-<p>By doing this, we let the browser know that the text is an actual quote. This is useful because
-  <ul>
-    <li>It will be rendered in an optimal way even in mobile devices or speech recognizing browsers for visually impaired people.</li>
-    <li>It is useful for search engines that might try specifically to find web pages with quotes.</li>
-    <li>We can give style to the elements in a consistent way. (You will understand this after learning CSS.)</li>
-  </ul>
-</p>
-</blockquote>  
+  
+#### **Note:** Why use `<q>` tags instead of just using `""`?  
+By doing this, we let the browser know that the text is an actual quote. This is useful because
+* It will be rendered in an optimal way even in mobile devices or speech recognizing browsers for visually impaired people.
+* It is useful for search engines that might try specifically to find web pages with quotes.
+* We can give style to the elements in a consistent way. (You will understand this after learning CSS.)
+
+
   
 ## Special Characters
 There are some characters in HTML that you cannot simply type in a text editor.  
