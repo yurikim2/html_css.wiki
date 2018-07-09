@@ -14,7 +14,7 @@ _Make sure you set the file format to 'All files'_
 5. You have just made your first code with HTML!  
 The \<h1\> is a heading 1 tag, which is used to define the most important heading.  
 ## Let's try adding some more code!
-Try adding some code to your `index.html` file like below.
+Try adding some code to your `index.html` file like below.  
 `<!-- start of page -->
 <h1>This is my first page.</h1>
 <!-- explanation about my feelings -->
